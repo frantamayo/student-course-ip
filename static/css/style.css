@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Segoe UI, Arial, sans-serif; background: #f4f6fb; color: #222; }
+nav { background: #2d3a8c; padding: 14px 24px; display: flex; gap: 20px; }
+nav a { color: #fff; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+.container { max-width: 900px; margin: 30px auto; padding: 0 16px; }
+h1, h2 { margin-bottom: 16px; color: #2d3a8c; }
+.card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.08); margin-bottom: 20px; }
+form { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+input, select, textarea { padding: 8px 10px; border: 1px solid #ccc; border-radius: 6px; flex: 1; min-width: 160px; }
+button { padding: 8px 16px; background: #2d3a8c; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+button:hover { background: #1f2a66; }
+button.danger { background: #c0392b; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #e3e6ef; text-align: left; }
+th { background: #eef0f8; }
+.msg { padding: 10px; border-radius: 6px; margin-bottom: 12px; display: none; }
+.msg.ok { background: #d4edda; color: #155724; display: block; }
+.msg.err { background: #f8d7da; color: #721c24; display: block; }
+.announcement { border-left: 4px solid #2d3a8c; padding: 10px 14px; margin-bottom: 10px; background: #fafbff; }
+.announcement small { color: #777; }
