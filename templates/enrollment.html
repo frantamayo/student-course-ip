@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enrollment</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a><a href="/students">Students</a><a href="/courses">Courses</a>
+    <a href="/enrollment">Enrollment</a><a href="/announcement">Announcements</a>
+  </nav>
+  <div class="container">
+    <h1>Enrollment</h1>
+    <div id="msg" class="msg"></div>
+    <div class="card">
+      <form id="enroll-form">
+        <select id="e-student" required></select>
+        <select id="e-course" required></select>
+        <button type="submit">Enroll</button>
+      </form>
+      <table>
+        <thead><tr><th>Student</th><th>Course</th><th></th></tr></thead>
+        <tbody id="enroll-body"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='javascript/script.js') }}"></script>
+</body>
+</html>
