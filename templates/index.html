@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Course System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="/">Home</a><a href="/students">Students</a><a href="/courses">Courses</a>
+    <a href="/enrollment">Enrollment</a><a href="/announcement">Announcements</a>
+  </nav>
+  <div class="container">
+    <h1>Student Course Management</h1>
+    <div class="card">
+      <h2>Overview</h2>
+      <div id="stats"></div>
+    </div>
+    <div class="card">
+      <h2>Latest Announcements</h2>
+      <div id="announcements"></div>
+    </div>
+  </div>
+  <script src="{{ url_for('static', filename='javascript/script.js') }}"></script>
+</body>
+</html>
